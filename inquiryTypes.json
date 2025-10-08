@@ -1,0 +1,19 @@
+{
+  "inquiryTypes": [
+    "Invoice Submission Query",
+    "Invoice Status Query",
+    "Invoice Statements",
+    "Remittance Query",
+    "Invoice Copy",
+    "Surcharges Related Query",
+    "Merchant Discount Rate",
+    "AP Portal Access Query",
+    "PO related query",
+    "Credit Memo Related Queries",
+    "Charge Back Related Queries",
+    "Invoice Request to Vendor",
+    "Payment Expedition Request Query",
+    "Master Data Update",
+    "Others"
+  ]
+}
